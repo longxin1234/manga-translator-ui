@@ -2,12 +2,12 @@
  "signatures": [
   {
    "keyid": "286ae6d2bac41d468049a5bd425ed1700148ccdfe12342308ed34c79b0fc025f",
-   "sig": "e5fbd0d188d32c991179e615d7a2d46ab2f6ed6f7acf45841093fe805cf2153840d3101cc06413b5c259e4e80ebef032e559c036270d5db192238cb83c242b09"
+   "sig": "e9a13cd7b73a5a8842e6d791c1d49fc7f518f29fba06153fa06770fcaace67c14d47ec32d5ac717a803ddedb58c34faf817b26a1c5caaf6b2a1bf0802da6c308"
   }
  ],
  "signed": {
   "_type": "targets",
-  "expires": "2025-09-18T11:12:51Z",
+  "expires": "2025-09-18T13:22:36Z",
   "spec_version": "1.0.31",
   "targets": {
    "MangaTranslatorUI-v1.3.0.tar.gz": {
@@ -20,9 +20,9 @@
      }
     },
     "hashes": {
-     "sha256": "e0d59d322cfcc8f6f2ace8bf866f5dc43aa7db5919809c7684473ce73d63f6a8"
+     "sha256": "3795cad0125f3b85c60298a9e37d6ecdc28c4541c7df999182ba7a7c7c8ed717"
     },
-    "length": 527212183
+    "length": 527216182
    }
   },
   "version": 2
