@@ -2,12 +2,12 @@
  "signatures": [
   {
    "keyid": "286ae6d2bac41d468049a5bd425ed1700148ccdfe12342308ed34c79b0fc025f",
-   "sig": "b9a944b05ba320bb8d7118fa1a720716479e9302eef5e8065510cb2b43ae9616cbd0749642ad4aaa1023bf23ab78913ad253cdfac82fdbd057b1bae29ecd8c0f"
+   "sig": "66143813658e2c7e5483a687f108b5ea923c46f5ffd0110ac835bfaf2b5d82e59f79ccbcc32fb61dc40a977f1335dd2a67a242175207e66775f9ffd33b9e7a0b"
   }
  ],
  "signed": {
   "_type": "targets",
-  "expires": "2025-09-19T09:03:34Z",
+  "expires": "2025-09-19T11:34:17Z",
   "spec_version": "1.0.31",
   "targets": {
    "MangaTranslatorUI-cpu-1.3.0.tar.gz": {
@@ -20,9 +20,9 @@
      }
     },
     "hashes": {
-     "sha256": "b71b4b65472e221b7800325578b2f6b06c1e80501b6ee7c85196da4d5fc30222"
+     "sha256": "cadd91c38ac002f8bea0d1802d0d74bb88d68edcf4b0ce9b0968797664859512"
     },
-    "length": 527724941
+    "length": 527724907
    },
    "MangaTranslatorUI-gpu-1.3.0.tar.gz": {
     "custom": {
@@ -34,9 +34,9 @@
      }
     },
     "hashes": {
-     "sha256": "80056b0a8605bbfe7a24eaa0e190799e6ad1dd17e61ff56bcac3f73199649e62"
+     "sha256": "f27da3f90cffaab36020dfba09535d595a7f37e1c7cd114b85d648ed3ef9d3e4"
     },
-    "length": 3683222187
+    "length": 3683225768
    }
   },
   "version": 2
