@@ -13,6 +13,7 @@
   - desktop-ui：基于 CustomTkinter（Tkinter 增强）的跨平台桌面 UI（主推）。
   - desktop_qt_ui：基于 PyQt6 的备选桌面 UI（实验/备用）。
 - 引擎核心：manga_translator Python 包，负责检测/OCR/翻译/渲染/修复等完整工作流，可被 CLI、WS/API、桌面 UI 直接复用。
+- 包管理：纯 Python 项目，无 package.json；依赖清单见 requirements_cpu.txt / requirements_gpu.txt。
 
 
 二、主要技术栈（按功能层分组）
